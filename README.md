@@ -3,6 +3,8 @@
 
 1. Press `Windows + R` and paste `C:\ProgramData\aviutl2\Script`
 2. Replace `@pjsekai-overlay-2.obj2` with the one you downloaded (**REMEMBER TO MAKE A BACKUP** so you can revert it later)
+3. Replace The file `@pjsekai-overlay-2.obj2` with this one
+4. ITS READY!
 
                                                             Mine
 <img width="1058" height="610" alt="image" src="https://github.com/user-attachments/assets/36f0c75e-d675-45c9-a107-36980c226c50" />
