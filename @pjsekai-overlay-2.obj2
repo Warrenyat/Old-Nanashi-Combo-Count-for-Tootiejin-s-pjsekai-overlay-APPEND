@@ -631,6 +631,14 @@ if PED_DATA and PED_DATA.version_status == "ok" then
       progress = ((obj.frame - OFFSET) - (PED_DATA.previous.time * obj.framerate)) * speed
     end
 
+     local tiny_start = 0
+    if PED_DATA.previous.combo ~= 0 then
+      tiny_start = 1 / speed
+    end
+    local combo_flash = PED_DATA.current.combo > PED_DATA.previous.combo
+      and progress_frame >= tiny_start
+      and progress_frame < tiny_start + math.max(1, 0.70 * obj.framerate)
+
     for i = 1, #combo_str do
       if #combo_str - last_digit < i then
         local digit = combo_str:sub(i, i)
@@ -644,6 +652,9 @@ if PED_DATA and PED_DATA.version_status == "ok" then
           obj.load("image", PED_DATA.path.."/combo/p"..digit..".png")
         else
           obj.load("image", PED_DATA.path.."/combo/n"..digit..".png")
+        end
+        if combo_flash then
+          obj.effect("ライト", "強さ", 45.0, "拡散", 25, "比率", 0.0, "逆光", 0, "色", 0xffffff)
         end
         obj.draw(shift * 72 * shift_fax, 0, 0, 0.70 * shift_fax)
       end
@@ -661,10 +672,10 @@ if PED_DATA and PED_DATA.version_status == "ok" then
             obj.load("image", PED_DATA.path.."/combo/b"..digit..".png")
             obj.setoption("blend", 0)
             obj.draw(shift * 72 * shift_fax, 0, 0, 0.70 * shift_fax, ap_alpha * alpha)
-            obj.draw(shift * 72 * shift_fax, 0, 0, 0.70 * shift_fax, alpha)
+            obj.load("image", PED_DATA.path.."/combo/p"..digit..".png")
             if progress > 8 and progress < 11 then
-              obj.setoption("blend", 1)
-              obj.draw(shift * 72 * shift_fax, 0, 0, 0.70 * shift_fax, alpha)
+              obj.effect("グロー", "強さ",  progress, "ぼかし", 5)
+              obj.effect("ライト", "強さ",  progress * 6.5, "逆光", 1)
             elseif progress >= 11 and progress < 14 then
               obj.effect("グロー", "強さ",  2.5 * (1 - (progress - 13) / 0.5), "ぼかし", 5)
               obj.effect("ライト", "強さ",  15 * (1 - (progress - 13) / 0.5), "逆光", 1)
@@ -681,6 +692,9 @@ if PED_DATA and PED_DATA.version_status == "ok" then
               obj.effect("グロー", "強さ",  2.5 * (1 - (progress - 13) / 0.5), "ぼかし", 5)
               obj.effect("ライト", "強さ",  15 * (1 - (progress - 13) / 0.5), "逆光", 1)
             end
+          end
+          if combo_flash then
+            obj.effect("ライト", "強さ", 45.0, "拡散", 25, "比率", 0.0, "逆光", 0, "色", 0xffffff)
           end
           obj.draw(shift * 72 * shift_fax, 0, 0, 0.70 * shift_fax, alpha)
         end
@@ -903,3 +917,6 @@ if PED_DATA and PED_DATA.version_status == "ok" then
   obj.copybuffer("obj", "tmp")
 end
 -- vim: set ft=lua fenc=cp932:
+
+
+-- omg haii fuvk u
