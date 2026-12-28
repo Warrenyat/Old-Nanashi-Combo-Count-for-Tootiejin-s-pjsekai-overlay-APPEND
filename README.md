@@ -7,7 +7,10 @@
 4. ITS READY!
 
                                                             Mine
-<img width="1058" height="610" alt="image" src="https://github.com/user-attachments/assets/36f0c75e-d675-45c9-a107-36980c226c50" />
+<img width="982" height="568" alt="Captura de pantalla 2026-12-27 214757" src="https://github.com/user-attachments/assets/ce5585b6-2235-44fb-8212-5c41a9d93a19" />
+
 
                                                    Tootiejin's (original)
-<img width="1058" height="607" alt="image" src="https://github.com/user-attachments/assets/0aafab50-c44f-4619-be2e-e15ef68ea5b6" />
+
+
+<img width="984" height="563" alt="Captura de pantalla 2026-12-27 214900" src="https://github.com/user-attachments/assets/915c4d87-7243-4ed2-9551-543f88a2e802" />
