@@ -14,3 +14,14 @@
 
 
 <img width="984" height="563" alt="Captura de pantalla 2026-12-27 214900" src="https://github.com/user-attachments/assets/915c4d87-7243-4ed2-9551-543f88a2e802" />
+
+
+Whats new:
+
+Fixed a MS delay 
+
+BEFORE:
+<img width="361" height="228" alt="Captura de pantalla 2026-12-30 221201" src="https://github.com/user-attachments/assets/19f6e6d8-021e-4408-8535-decf3bf38382" />
+
+AFTER:
+<img width="161" height="167" alt="Captura de pantalla 2026-12-30 222130" src="https://github.com/user-attachments/assets/bde66b23-afda-463a-aecc-b476ad98f738" />
