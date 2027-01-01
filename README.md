@@ -19,6 +19,7 @@
 
 Whats new: 
 
-Added a Toggle between Tootiejin's Combo and Sevenc-nanashi, 0 (default and tootiejin's) 1 sevenc-nanashi.
+Added a integer trackbar between Tootiejin's Combo and Sevenc-nanashi, 0 (default and tootiejin's) 1 sevenc-nanashi.
 
+<img width="260" height="58" alt="Captura de pantalla 2027-01-01 202806" src="https://github.com/user-attachments/assets/5d95b4f0-16a8-47ef-9e6a-4fa0462fc8ea" />
 
