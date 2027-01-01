@@ -20,15 +20,8 @@ Whats new:
 
 Fixed a MS delay 
 
-                                                              BEFORE:
+(Didnt add a "before" because it was the default.)
 
 
-
-<img width="361" height="228" alt="Captura de pantalla 2026-12-30 221201" src="https://github.com/user-attachments/assets/19f6e6d8-021e-4408-8535-decf3bf38382" />
-
-
-                                                              AFTER:
-
-
-
-<img width="161" height="167" alt="Captura de pantalla 2026-12-30 222130" src="https://github.com/user-attachments/assets/bde66b23-afda-463a-aecc-b476ad98f738" />
+AFTER
+<img width="983" height="563" alt="image" src="https://github.com/user-attachments/assets/41b5450b-a2cd-4811-906c-9cd708064d88" />
