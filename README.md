@@ -16,12 +16,13 @@
 <img width="984" height="563" alt="Captura de pantalla 2026-12-27 214900" src="https://github.com/user-attachments/assets/915c4d87-7243-4ed2-9551-543f88a2e802" />
 
 
-Whats new:
-
-Fixed a MS delay 
+Whats new: 
 
 (Didnt add a "before" because it was the default.)
 
 
 AFTER
 <img width="983" height="563" alt="image" src="https://github.com/user-attachments/assets/41b5450b-a2cd-4811-906c-9cd708064d88" />
+
+
+-Added A backup file in [Latest Release](http://github.com/Warrenyat/Old-Nanashi-Combo-Count-for-Tootiejin-s-pjsekai-overlay-APPEND/releases/tag/v0.2.1)
