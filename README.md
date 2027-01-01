@@ -4,7 +4,8 @@
 1. Press `Windows + R` and paste `C:\ProgramData\aviutl2\Script`
 2. Replace `@pjsekai-overlay-2.obj2` with the one you downloaded (**REMEMBER TO MAKE A BACKUP** so you can revert it later)
 3. Replace The file `@pjsekai-overlay-2.obj2` with this one
-4. ITS READY!
+4. Toggle sevenc-nanashi combo to "1" in `Combo@pjsekai-overlay-2`
+5. ready to use!
 
                                                             Mine
 <img width="982" height="568" alt="Captura de pantalla 2026-12-27 214757" src="https://github.com/user-attachments/assets/ce5585b6-2235-44fb-8212-5c41a9d93a19" />
@@ -18,11 +19,6 @@
 
 Whats new: 
 
-(Didnt add a "before" because it was the default.)
+Added a Toggle between Tootiejin's Combo and Sevenc-nanashi, 0 (default and tootiejin's) 1 sevenc-nanashi.
 
 
-AFTER
-<img width="983" height="563" alt="image" src="https://github.com/user-attachments/assets/41b5450b-a2cd-4811-906c-9cd708064d88" />
-
-
--Added A backup file in [Latest Release](http://github.com/Warrenyat/Old-Nanashi-Combo-Count-for-Tootiejin-s-pjsekai-overlay-APPEND/releases/tag/v0.2.1)
